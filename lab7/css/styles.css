@@ -1,0 +1,431 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.42857143;
+  color: #333;
+  background-color: #fff;
+}
+
+a {
+  color: #0076A8;
+  text-decoration: none;
+  transition: color 0.3s ease-out;
+}
+a:hover,
+a:focus {
+  color: #00A1E4;
+}
+
+h2,
+h3 {
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1.1;
+  color: inherit;
+}
+
+.container,
+.container-fluid {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.clearfix::after {
+  display: table;
+  clear: both;
+  content: "";
+}
+
+/* ---------- Header: hero_container (Flexbox) ---------- */
+
+#hero_container {
+  display: flex;
+  flex-direction: column;
+}
+
+#hero_container .region-hero {
+  display: flex;
+  flex-direction: column;
+}
+
+#hero {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 200px;
+  overflow: hidden;
+  background: rgb(46, 49, 146) url("../images/hero.png") no-repeat center center;
+  background-size: cover;
+}
+
+#hero .shadow {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 120px;
+  background: linear-gradient(to bottom, rgba(46, 49, 146, 0), rgb(46, 49, 146));
+  pointer-events: none;
+}
+
+#hero .container {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin: auto;
+}
+
+#hero h2 {
+  margin: 0 0 2.4rem 0;
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+}
+
+#hero a {
+  color: #fff;
+  transition: color 0.3s ease-out;
+}
+#hero a:hover,
+#hero a:focus,
+#hero a:active {
+  color: #00A1E4;
+}
+
+#block-lpnushortcutstop4 {
+  display: flex;
+  flex-direction: column;
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  background: rgb(46, 49, 146);
+}
+
+#block-lpnushortcutstop4::before {
+  display: block;
+  width: 100%;
+  height: 2px;
+  content: "";
+  background-image: linear-gradient(to right, #2E3192 0%, #fff 50%, #2E3192 100%);
+}
+
+#block-lpnushortcutstop4 > .field {
+  flex: 1 1 auto;
+}
+
+#block-lpnushortcutstop4 .container-fluid > .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+#block-lpnushortcutstop4 .row > a {
+  display: flex;
+  flex: 0 0 50%;
+  max-width: 50%;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease-out;
+}
+#block-lpnushortcutstop4 .row > a:hover,
+#block-lpnushortcutstop4 .row > a:focus,
+#block-lpnushortcutstop4 .row > a:active {
+  color: #00A1E4;
+  text-decoration: none;
+}
+
+#block-lpnushortcutstop4 .row > a > div {
+  position: relative;
+  width: 100%;
+  min-height: 104px;
+  padding: 0 15px;
+}
+
+#block-lpnushortcutstop4 h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 50%;
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+#block-lpnushortcutstop4 h2 i {
+  margin-right: 0.5rem;
+  color: #00A1E4;
+}
+
+.shortcut-1,
+.shortcut-4 {
+  background: #252775;
+}
+
+/* ---------- Main: news of the university (CSS Grid) ---------- */
+
+.main-container {
+  padding-bottom: 60px;
+}
+
+#block-views-block-front-page-news-block-3 .view-header h2 {
+  margin: 30px 0;
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+}
+
+#block-views-block-front-page-news-block-3 .view-header h2 a {
+  color: #0076A8;
+  border-bottom: 2px solid #0076A8;
+  transition: color 0.3s ease-out, border-color 0.3s ease-out;
+}
+#block-views-block-front-page-news-block-3 .view-header h2 a:hover,
+#block-views-block-front-page-news-block-3 .view-header h2 a:active {
+  color: #00A1E4;
+  border-bottom-color: #00A1E4;
+}
+
+#block-views-block-front-page-news-block-3 .views-view-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 0 -15px;
+}
+
+#block-views-block-front-page-news-block-3 .views-view-grid > .row {
+  display: contents;
+}
+
+#block-views-block-front-page-news-block-3 .views-col {
+  min-width: 0;
+  padding: 0 15px 30px;
+  animation: fadeInUp 0.5s ease both;
+}
+
+#block-views-block-front-page-news-block-3 .views-col:nth-child(2) {
+  animation-delay: 0.05s;
+}
+#block-views-block-front-page-news-block-3 .views-col:nth-child(3) {
+  animation-delay: 0.1s;
+}
+#block-views-block-front-page-news-block-3 .views-col:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+#block-views-block-front-page-news-block-3 .views-col > div {
+  background: #f6f6f6;
+}
+
+#block-views-block-front-page-news-block-3 .views-col > div > span {
+  display: block;
+}
+
+#block-views-block-front-page-news-block-3 .views-col a {
+  display: block;
+  color: #0076A8;
+}
+
+.news_teaser {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  color: #444444;
+  background: #f6f6f6;
+}
+
+.news_teaser img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: -12px;
+  border-bottom: 2px solid #757575;
+  opacity: 1;
+  transition: opacity 0.3s ease-out;
+}
+
+.news_teaser span {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin-left: 15px;
+  padding: 5px 7px;
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: #757575;
+}
+
+#block-views-block-front-page-news-block-3 .views-col h3 {
+  margin: 15px 0 0;
+  padding: 0 15px 15px;
+  color: #0076A8;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.1rem;
+  transition: color 0.3s ease-out;
+}
+
+#block-views-block-front-page-news-block-3 .views-col a:hover img,
+#block-views-block-front-page-news-block-3 .views-col a:focus img {
+  opacity: 0.65;
+}
+
+#block-views-block-front-page-news-block-3 .views-col a:hover h3,
+#block-views-block-front-page-news-block-3 .views-col a:focus h3,
+#block-views-block-front-page-news-block-3 .views-col a:active h3 {
+  color: #00A1E4;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Tablet: 768px - 1023px ---------- */
+
+@media (min-width: 480px) {
+  #hero {
+    min-height: 300px;
+  }
+  #hero .shadow {
+    min-height: 160px;
+  }
+  #hero h2 {
+    margin-bottom: 3rem;
+    font-size: 3.4rem;
+  }
+  #block-lpnushortcutstop4 .row > a > div {
+    min-height: 106px;
+  }
+  #block-lpnushortcutstop4 h2 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 750px;
+  }
+  #hero {
+    min-height: 400px;
+  }
+  #hero .shadow {
+    min-height: 215px;
+  }
+  #hero h2 {
+    margin-bottom: 3rem;
+    font-size: 4rem;
+  }
+  #block-lpnushortcutstop4 .row > a {
+    flex-basis: 25%;
+    max-width: 25%;
+  }
+  #block-lpnushortcutstop4 .row > a > div {
+    min-height: 110px;
+  }
+  #block-lpnushortcutstop4 h2 {
+    font-size: 1.5rem;
+  }
+  .shortcut-1,
+  .shortcut-3 {
+    background: none;
+  }
+  .shortcut-2,
+  .shortcut-4 {
+    background: #252775;
+  }
+  #block-views-block-front-page-news-block-3 .view-header h2 {
+    font-size: 2.4rem;
+  }
+  #block-views-block-front-page-news-block-3 .views-view-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Desktop: 1024px and wider ---------- */
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 970px;
+  }
+  #hero {
+    min-height: 500px;
+  }
+  #hero .shadow {
+    min-height: 270px;
+  }
+  #hero h2 {
+    margin-bottom: 4rem;
+  }
+  #block-lpnushortcutstop4 .row > a > div {
+    min-height: 124px;
+  }
+  #block-lpnushortcutstop4 h2 {
+    font-size: 1.8rem;
+  }
+  #block-views-block-front-page-news-block-3 .views-view-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px;
+  }
+  #hero {
+    min-height: 550px;
+  }
+  #hero .shadow {
+    min-height: 295px;
+  }
+  #hero h2 {
+    margin-bottom: 5rem;
+    font-size: 5rem;
+  }
+  #block-lpnushortcutstop4 .row > a > div {
+    min-height: 134px;
+  }
+  #block-lpnushortcutstop4 h2 {
+    font-size: 2.1rem;
+  }
+  #block-views-block-front-page-news-block-3 .view-header h2 {
+    font-size: 2.8rem;
+  }
+  #block-views-block-front-page-news-block-3 .views-col h3 {
+    margin-top: 20px;
+  }
+}
